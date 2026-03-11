@@ -1,0 +1,262 @@
+/*
+  GlowCare: Core Stylesheet
+  Notes:
+  - Uses Bootstrap for layout and responsiveness
+  - Custom styles enhance brand look and feel
+*/
+
+:root {
+  --rose: #e26e8b;
+  --rose-dark: #c95774;
+  --sage: #6b8b7a;
+  --peach: #f6d5d8;
+  --cream: #fbf0f2;
+  --ink: #2b2b2b;
+  --muted: #6c6c6c;
+  --white: #ffffff;
+  --shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Manrope", sans-serif;
+  color: var(--ink);
+  background: linear-gradient(180deg, #fff 0%, var(--cream) 100%);
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: "Playfair Display", serif;
+  color: var(--ink);
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Navbar */
+.navbar-brand {
+  font-family: "Playfair Display", serif;
+  letter-spacing: 0.5px;
+}
+
+.nav-link {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.nav-link:hover,
+.nav-link:focus {
+  color: var(--rose);
+}
+
+/* Hero */
+.hero {
+  padding: 70px 0 40px;
+}
+
+.hero-card {
+  background: var(--white);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  padding: 30px;
+  animation: fadeUp 0.8s ease both;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: var(--peach);
+  color: var(--rose-dark);
+  padding: 6px 14px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.hero img {
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  width: 100%;
+  object-fit: cover;
+}
+
+/* Sections */
+.section-padding {
+  padding: 50px 0;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.section-title span {
+  display: inline-block;
+  width: 32px;
+  height: 3px;
+  background: var(--rose);
+  border-radius: 3px;
+}
+
+.section-subtitle {
+  color: var(--muted);
+}
+
+/* Cards */
+.brand-card {
+  background: var(--white);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: var(--shadow);
+  height: 100%;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.brand-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.product-card img {
+  height: 190px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.product-badge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--white);
+  background: var(--rose);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+/* Buttons */
+.btn-brand {
+  background: var(--rose);
+  color: var(--white);
+  border-radius: 10px;
+  padding: 10px 18px;
+  font-weight: 600;
+  border: none;
+}
+
+.btn-brand:hover,
+.btn-brand:focus {
+  background: var(--rose-dark);
+  color: var(--white);
+}
+
+.btn-outline-brand {
+  border: 1px solid var(--rose);
+  color: var(--rose);
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.btn-outline-brand:hover,
+.btn-outline-brand:focus {
+  background: var(--rose);
+  color: var(--white);
+}
+
+/* Newsletter */
+.newsletter {
+  background: var(--white);
+  border-radius: 18px;
+  padding: 30px;
+  box-shadow: var(--shadow);
+}
+
+/* Footer */
+footer {
+  background: #fff;
+  border-top: 1px solid #f0dfe2;
+  padding: 40px 0 25px;
+}
+
+.footer-title {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.footer-link {
+  color: var(--muted);
+  display: inline-block;
+  margin-bottom: 6px;
+}
+
+.footer-link:hover {
+  color: var(--rose);
+}
+
+.social-icon {
+  font-size: 1.2rem;
+  color: var(--ink);
+  margin-right: 10px;
+}
+
+.social-icon:hover {
+  color: var(--rose);
+}
+
+/* Back to top */
+#backToTop {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  display: none;
+  z-index: 999;
+  border-radius: 999px;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Simple animation */
+.fade-up {
+  animation: fadeUp 0.9s ease both;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Utility */
+.text-rose {
+  color: var(--rose);
+}
+
+.badge-soft {
+  background: var(--peach);
+  color: var(--rose-dark);
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.8rem;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .hero {
+    padding-top: 40px;
+  }
+
+  .navbar-nav {
+    gap: 6px;
+  }
+}
